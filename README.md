@@ -2,7 +2,6 @@
 
 A modern, full-stack Job Portal application built with Microservices Architecture. The platform enables job seekers to find opportunities and employers to post and manage job listings.
 
-![Job Portal](https://img.shields.io/badge/Job-Portal-Microservices-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Docker](https://img.shields.io/badge/Docker-Ready-blue)
 
